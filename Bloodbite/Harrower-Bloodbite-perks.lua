@@ -8,18 +8,18 @@ perks = {
   [6]={remove={"(+0)"}, add={"(+1) (Add +2 (attack) if (bloodbite) is (attached) onto the target)"}},
   [7]={add={"(+1) (stun)"}},
   [8]={add={"(+1) (stun)"}},
-  [9]={add={"(+2) ((safeguard) self or (ward) self)"}},
-  [10]={add={"(+0) ((heal) 1 (range) 1 (target) 2,) rolling"}},
-  [11]={add={"(+0) ((heal) 1 (range) 1 (target) 2,) rolling"}},
-  [12]={add={"(+0) ((heal) 1 (range) 1 (target) 2,) rolling"}},
-  [13]={ignore=ClassApi.PerkType.IgnoreScenario, add={"(+0) ((bloodbite) performs: (attach) (range) 3) rolling"}},
-  [14]={ignore=ClassApi.PerkType.IgnoreItem, add={"(+0) ((bloodbite) performs: (attach) (range) 3) rolling"}},
-  --You are immune to forced movement while (attached), and whenever you would gain (immobilize) while (attached), prevent the condition.
-  [15]={unlock="Never Going to Give You Up"},
-  --Whenever an ally opens a door, you may (attach) onto that ally.
-  [16]={unlock="In Good Company"},
-  --At the start of the scenario, perform: ((ward)(range)3, (attach)).
-  [17]={unlock="Instant Connection"},
-  --Whenever you grant an attack, you may draw an attack modifier card and add it to the attack.
-  [18]={unlock="Happy Helpers"},
+  [9]={add={"(+2) ((safeguard) , self or (ward) self)"}},
+  [10]={add={"(+1) ((heal) 1 (range) 1 (target) 2,) rolling"}},
+  [11]={add={"(+1) ((heal) 1 (range) 1 (target) 2,) rolling"}},
+  [12]={add={"(+1) ((heal) 1 (range) 1 (target) 2,) rolling"}},
+  [13]={ignore=ClassApi.PerkType.IgnoreScenario, add={"(+0) (Perform: (move) 2 or (attach) (range) 3) rolling"}},
+  [14]={ignore=ClassApi.PerkType.IgnoreItem, add={"(+0) (Perform: (move) 2 or (attach) (range) 3) rolling"}},
+  --You are immune to forced movement while (attached), and whenever you would gain (immobilize) while (attached), prevent the condition
+  [15]={unlock="Perk Reminder Never Going to Give You Up"},
+  --Whenever an ally opens a door, you may (attach) onto that ally
+  [16]={unlock="Perk Reminder In Good Company"},
+  --At the start of the scenario, perform: ((ward)(range)3, (attach))
+  [17]={unlock="Perk Reminder Instant Connection"},
+  --Whenever you long rest, perform: ((attach)(target)1 figure)
+  [18]={unlock="Perk Reminder Happy Helpers"},
 },

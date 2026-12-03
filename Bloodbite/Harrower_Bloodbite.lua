@@ -57,35 +57,35 @@ __bundle_register("__root", function(require, _LOADED, __bundle_register, __bund
   local sheet = CharacterSheet.create({
     perkPositions = {
       --[][] Replace one [amd-minus-1] card with one “[bloodbite] gains [shield]1”[rolling] card
-      { 81.4891704811, 325.2046149995 },
-      { 100.7110732485, 325.2046149995 },
+      { 81.4891704811, 327.4139911712 },
+      { 100.7110732485, 327.4139911712 },
       --[][] Replace one [amd-minus-1] card with one [amd-plus-0][poison] card
-      { 81.4891704811, 272.5577232849 },
-      { 100.7110732485, 272.5577232849 },
+      { 81.4891704811, 268.095244761 },
+      { 100.7110732485, 268.095244761 },
       --[][] Replace one [amd-plus-0] card with one [amd-plus-1] “Add +2[attack] if [bloodbite] is [attached] onto the target” card
-      { 81.4891704811, 219.9139684484 },
-      { 100.7110732485, 219.9139684484 },
+      { 81.4891704811, 208.7764666653 },
+      { 100.7110732485, 208.7764666653 },
       --[][] Add one [amd-plus-1][stun] card
-      { 81.4891704811, 146.3202400587 },
-      { 100.7110732485, 146.3202400587 },
+      { 81.4891704811, 126.0420970896 },
+      { 100.7110732485, 126.0420970896 },
       --[] Add one [amd-plus-2]“[safeguard], self or [ward], self” card
-      { 81.4891704811, 114.6233535829 },
-      --[][][] Add one “[heal]1, [target]2, [range]1” [rolling] card
-      { 81.4891704811, 61.9764301826 },
-      { 100.7110732485, 61.9764301826 },
-      { 119.9329403591, 61.976402468 },
-      --[] Ignore scenario effects and add one “[bloodbite] performs: [attach][range]3” [rolling] card
-      { 81.4891704811, 9.3327704031 },
-      --[] Ignore item [item-minus-1] effects and add one “[bloodbite] performs: [attach][range]3”[rolling] card
-      { 81.4891704811, -64.2609896723 },
+      { 81.4891704811, 90.1358369669 },
+      --[][][] Add one [amd-plus-1]“[heal]1, [target]2, [range]1” [rolling] card
+      { 81.4891704811, 30.8170905568 },
+      { 100.7110732485, 30.8170905568 },
+      { 119.9329403591, 30.8170628422 },
+      --[] Ignore scenario effects and add one “Perform: [move]2 or [attach][range]3” [rolling] card
+      { 81.4891704811, -28.5016558534 },
+      --[] Ignore item [item-minus-1] effects and add one “Perform: [move]2 or [attach][range]3”[rolling] card
+      { 81.4891704811, -111.2329202365 },
       --[] You are immune to forced movement while [attached], and whenever you would gain [immobilize] while [attached], prevent the condition
-      { 81.4891704811, -137.8516445551 },
+      { 81.4891704811, -193.9641212485 },
       --[] Whenever an ally opens a door, you may [attach] onto that ally
-      { 81.4891704811, -232.3922729911 },
+      { 81.4891704811, -300.1110087973 },
       --[] At the start of the scenario, perform: “[ward][range]3, [attach]”
-      { 81.4891704811, -285.035996142 },
-      --[] Whenever you grant an attack, you may draw an attack modifier card as if you were making the attack. The ally may add your modifier instead of their own, or both if they have [strengthen]
-      { 81.4891704811, -337.6828878566 },
+      { 81.4891704811, -359.4297552074 },
+      --[] Whenever you long rest, perform: “[attach][target]1 figure”
+      { 81.4891704811, -418.7485016175 },
     },
   })
 
