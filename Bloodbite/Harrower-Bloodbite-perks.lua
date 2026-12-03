@@ -8,7 +8,7 @@ perks = {
   [6]={remove={"(+0)"}, add={"(+1) (Add +2 (attack) if (bloodbite) is (attached) onto the target)"}},
   [7]={add={"(+1) (stun)"}},
   [8]={add={"(+1) (stun)"}},
-  [9]={add={"(+2) ((safeguard) , self or (ward), self)"}},
+  [9]={add={"(+2) ((safeguard), self or (ward), self)"}},
   [10]={add={"(+1) ((heal) 1 (range) 1 (target) 2,) rolling"}},
   [11]={add={"(+1) ((heal) 1 (range) 1 (target) 2,) rolling"}},
   [12]={add={"(+1) ((heal) 1 (range) 1 (target) 2,) rolling"}},
