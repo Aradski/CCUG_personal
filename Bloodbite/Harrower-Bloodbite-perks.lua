@@ -17,9 +17,9 @@ perks = {
   --You are immune to forced movement while (attached), and whenever you would gain (immobilize) while (attached), prevent the condition
   [15]={unlock="Perk Reminder Never Going to Give You Up"},
   --Whenever an ally opens a door, you may (attach) onto that ally
-  [16]={unlock="Perk Reminder In Good Company"},
+  [16]={unlock="Perk Reminder Hand in Hand"},
   --At the start of the scenario, perform: ((ward)(range)3, (attach))
   [17]={unlock="Perk Reminder Instant Connection"},
-  --Whenever you long rest, perform: ((attach)(target)1 figure)
-  [18]={unlock="Perk Reminder Happy Helpers"},
+  --Whenever you long rest, perform: ((attach)(range)3)
+  [18]={unlock="Perk Reminder In Good Company"},
 },
