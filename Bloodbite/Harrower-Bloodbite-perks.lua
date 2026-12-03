@@ -15,11 +15,11 @@ perks = {
   [13]={ignore=ClassApi.PerkType.IgnoreScenario, add={"(+0) (Perform: (move) 2 or (attach) (range) 3) rolling"}},
   [14]={ignore=ClassApi.PerkType.IgnoreItem, add={"(+0) (Perform: (move) 2 or (attach) (range) 3) rolling"}},
   --You are immune to forced movement while (attached), and whenever you would gain (immobilize) while (attached), prevent the condition
-  [15]={unlock="Perk Reminder Never Going to Give You Up"},
+  [15]={unlock="Never Going to Give You Up"},
   --Whenever an ally opens a door, you may (attach) onto that ally
-  [16]={unlock="Perk Reminder Hand in Hand"},
+  [16]={unlock="Hand in Hand"},
   --At the start of the scenario, perform: ((ward)(range)3, (attach))
-  [17]={unlock="Perk Reminder Instant Connection"},
+  [17]={unlock="Instant Connection"},
   --Whenever you long rest, perform: ((attach)(range)3)
-  [18]={unlock="Perk Reminder In Good Company"},
+  [18]={unlock="In Good Company"},
 },
