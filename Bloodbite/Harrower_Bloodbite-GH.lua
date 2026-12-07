@@ -84,7 +84,7 @@ __bundle_register("__root", function(require, _LOADED, __bundle_register, __bund
       { 81.4891704811, -300.1110087973 },
       --[] At the start of the scenario, perform: “[ward][range]3, [attach]”
       { 81.4891704811, -359.4297552074 },
-      --[] Whenever you long rest, perform: “[attach][target]1 figure”
+      --[] Whenever you long rest, perform: “[attach][range]3”
       { 81.4891704811, -418.7485016175 },
     },
   })
@@ -978,7 +978,7 @@ __bundle_register("lib.xmlui.XmlUiElement", function(require, _LOADED, __bundle_
   ---@field id nil | string @A unique string used to identify the element from Lua scripting.
   ---@field active nil | boolean @Specifies whether or not this element and its children are visible and contribute to layout. Modifying this via script will not trigger animations.
   ---@field rectAlignment nil | tts__UIElement_Alignment @The element's anchor and pivot point, relative to its parent element.
-  ---@field width nil | number @  The width of this element in pixels or as a percentage of the width of its parent.
+  ---@field width nil | number @ 	The width of this element in pixels or as a percentage of the width of its parent.
   ---@field height nil | number @The height of this element in pixels or as a percentage of the height of its parent.
   ---@field position nil | seb_Vector3
   ---@field rotation nil | seb_Vector3
