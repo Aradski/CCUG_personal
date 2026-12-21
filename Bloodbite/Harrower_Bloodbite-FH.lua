@@ -78,10 +78,10 @@ __bundle_register("__root", function(require, _LOADED, __bundle_register, __bund
       { 81.4891704811, -418.7485016175 },
     },
     masteryPositions = {
-      --[] [attach] onto a different figure each turn
-      { -338.7639408776, -353.8735023145 },
-      --[] Something Something
-      { -338.7639408776, -430.3141535996 },
+      --[] In a single scenario, [attach] onto a different figure each turn
+      { -338.7639408776, -333.5422859016 },
+      --[] In a single scenario, give a positive condition to an ally or a negative condition to an enemy each turn, except when performing a long rest
+      { -338.7639408776, -389.0360054547 },
     },
   })
 end)
