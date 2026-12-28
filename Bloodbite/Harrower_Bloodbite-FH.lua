@@ -47,41 +47,41 @@ __bundle_register("__root", function(require, _LOADED, __bundle_register, __bund
   CharacterSheet.setup({
     perkPositions = {
       --[][] Replace one [amd-minus-1] card with one “[bloodbite] gains [shield]1”[rolling] card
-      { 81.4891704811, 327.4139911712 },
-      { 100.7110732485, 327.4139911712 },
+      { 81.4891851075, 326.4389489323 },
+      { 100.7110363645, 326.4389489323 },
       --[][] Replace one [amd-minus-1] card with one [amd-plus-0][poison] card
-      { 81.4891704811, 268.095244761 },
-      { 100.7110732485, 268.095244761 },
+      { 81.4891851075, 265.1670611172 },
+      { 100.7110363645, 265.1670611172 },
       --[][] Replace one [amd-plus-0] card with one [amd-plus-1] “Add +2[attack] if [bloodbite] is [attached] onto the target” card
-      { 81.4891704811, 208.7764666653 },
-      { 100.7110732485, 208.7764666653 },
+      { 81.4891851075, 203.8983101822 },
+      { 100.7110363645, 203.8983101822 },
       --[][] Add one [amd-plus-1][stun] card
-      { 81.4891704811, 126.0420970896 },
-      { 100.7110732485, 126.0420970896 },
-      --[] Add one [amd-plus-2]“[safeguard], self or [ward], self” card
-      { 81.4891704811, 90.1358369669 },
+      { 81.4891851075, 119.2139529877 },
+      { 100.7110363645, 119.2139529877 },
+      --[] Add one [amd-plus-2]“[ward], self” card
+      { 81.4891851075, 81.3577031178 },
       --[][][] Add one [amd-plus-1]“[heal]1, [target]2, [range]1” [rolling] card
-      { 81.4891704811, 30.8170905568 },
-      { 100.7110732485, 30.8170905568 },
-      { 119.9329403591, 30.8170628422 },
+      { 81.4891851075, 43.4983163679 },
+      { 100.7110363645, 43.4983163679 },
+      { 119.9329232782, 43.4983440825 },
       --[] Ignore scenario effects and add one “Perform: [move]2 or [attach][range]3” [rolling] card
-      { 81.4891704811, -28.5016558534 },
+      { 81.4891851075, -17.7704662527 },
       --[] Ignore item [item-minus-1] effects and add one “Perform: [move]2 or [attach][range]3”[rolling] card
-      { 81.4891704811, -111.2329202365 },
+      { 81.4891851075, -102.4548234473 },
       --[] You are immune to forced movement while [attached], and whenever you would gain [immobilize] while [attached], prevent the condition
-      { 81.4891704811, -193.9641212485 },
+      { 81.4891851075, -187.1360754474 },
       --[] Whenever an ally opens a door, you may [attach] onto that ally
-      { 81.4891704811, -300.1110087973 },
+      { 81.4891851075, -295.2329020214 },
       --[] At the start of the scenario, perform: “[ward][range]3, [attach]”
-      { 81.4891704811, -359.4297552074 },
+      { 81.4891851075, -356.501684642 },
       --[] Whenever you long rest, perform: “[attach][range]3”
-      { 81.4891704811, -418.7485016175 },
+      { 81.4891851075, -417.7735724571 },
     },
     masteryPositions = {
       --[] In a single scenario, [attach] onto a different figure each turn
-      { -338.7639408776, -333.5422859016 },
+      { -338.7639597988, -333.5423063157 },
       --[] In a single scenario, give a positive condition to an ally or a negative condition to an enemy each turn, except when performing a long rest
-      { -338.7639408776, -389.0360054547 },
+      { -338.7639597988, -389.0360608958 },
     },
   })
 end)
@@ -935,7 +935,7 @@ __bundle_register("lib.xmlui.XmlUiElement", function(require, _LOADED, __bundle_
   ---@field id nil | string @A unique string used to identify the element from Lua scripting.
   ---@field active nil | boolean @Specifies whether or not this element and its children are visible and contribute to layout. Modifying this via script will not trigger animations.
   ---@field rectAlignment nil | tts__UIElement_Alignment @The element's anchor and pivot point, relative to its parent element.
-  ---@field width nil | number @ 	The width of this element in pixels or as a percentage of the width of its parent.
+  ---@field width nil | number @  The width of this element in pixels or as a percentage of the width of its parent.
   ---@field height nil | number @The height of this element in pixels or as a percentage of the height of its parent.
   ---@field position nil | seb_Vector3
   ---@field rotation nil | seb_Vector3
